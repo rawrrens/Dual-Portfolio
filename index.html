@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual Portfolio - renxx.ce & carl.jowen</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="page-loader">
+        <div class="loader-particles" id="loader-particles"></div>
+        <div class="loader-content">
+            <div class="loader-spinner-container">
+                <div class="loader-spinner"></div>
+                <div class="loader-glow"></div>
+            </div>
+            <div class="loader-percentage" id="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text" id="nav-logo">renxx.ce</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <div class="user-dropdown">
+                        <button class="dropdown-btn" id="user-dropdown-btn">
+                            <span class="current-user">renxx.ce</span>
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </button>
+                        <div class="dropdown-menu" id="user-dropdown-menu">
+                            <div class="dropdown-item active" data-user="lawrence">
+                                <div class="user-avatar lawrence-avatar">RC</div>
+                                <div class="user-info">
+                                    <span class="user-name">renxx.ce</span>
+                                    <span class="user-title">Digital Artist</span>
+                                </div>
+                            </div>
+                            <div class="dropdown-item" data-user="carl">
+                                <div class="user-avatar carl-avatar">CJ</div>
+                                <div class="user-info">
+                                    <span class="user-name">carl.jowen</span>
+                                    <span class="user-title">IT Student</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Lawrence Portfolio (renxx.ce) -->
+        <div class="portfolio-content active" id="lawrence-portfolio">
+            <!-- Hero Section -->
+            <section id="home" class="hero-section">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <div class="hero-visual">
+                            <div class="profile-image">
+                                <div class="profile-image-container">
+                                    <img src="images/lawrence-photo.jpg" alt="Lawrence Timkang" class="profile-img-main" onerror="this.src='https://via.placeholder.com/300x300/E91E63/ffffff?text=LT'">
+                                    <img src="images/lawrence-cartoon.jpg" alt="Lawrence Timkang Cartoon" class="profile-img-hover" onerror="this.src='https://via.placeholder.com/300x300/FF7A7A/ffffff?text=🎨'">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-text">
+                            <h1 class="hero-title">Lawrence C. Timkang</h1>
+                            <p class="hero-description">
+                                2nd Year BSIT Student passionate about web development and creative digital art.<br>
+                            </p>
+                            <div class="hero-buttons">
+                                <a href="#about" class="cta-button primary">
+                                    <span>Get to know me!</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/renss.ce" target="_blank" class="social-btn">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span> Lawrence Timkang</span>
+                                </a>
+                                <a href="https://www.instagram.com/rawr.rens" target="_blank" class="social-btn">
+                                    <i class="fab fa-instagram"></i>
+                                    <span> rawrrens</span>
+                                </a>
+                                <a href="https://www.instagram.com/renxx.ce/" target="_blank" class="social-btn">
+                                    <i class="fab fa-instagram"></i>
+                                    <span> renxx.ce</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hi! I'm Lawrence C. Timkang, a 2nd year Bachelor of Science in Information Technology student. </p>
+                        <p> I'm currently learning about creating websites using HTML, CSS, and JavaScript. My passion lies in exploring programs related to IT and continuously learning about various IT concepts and technologies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="skill-title">Digital Art</h3>
+                        <p class="skill-description">Creating stunning digital artwork using industry-standard tools</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3 class="skill-title">Frontend Development</h3>
+                        <p class="skill-description">Building responsive and interactive web experiences</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="skill-title">UI/UX Design</h3>
+                        <p class="skill-description">Designing user-centered interfaces and experiences</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h3 class="skill-title">JavaScript</h3>
+                        <p class="skill-description">Adding dynamic functionality and interactivity</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="skill-title">MODEL</h3>
+                        <p class="skill-description">Joining pageants and inspiring others through modeling.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section">
+                <div class="container">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:rencetimkang27@gmail.com" class="contact-link">
+                                    <span>rencetimkang27@gmail.com</span>
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-instagram"></i>
+                                <a href="https://www.instagram.com/rawr.rens" target="_blank" class="contact-link">
+                                    <span>@rawr.rens</span>
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-facebook"></i>
+                                <a href="https://www.facebook.com/lawrence.c.timkang" target="_blank" class="contact-link">
+                                    <span>Lawrence C. Timkang</span>
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-instagram"></i>
+                                <a href="https://www.instagram.com/renxx.ce/" target="_blank" class="contact-link">
+                                    <span>@renxx.ce - Digital Artist Account</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Carl Portfolio (carl.jowen) -->
+        <div class="portfolio-content" id="carl-portfolio">
+            <!-- Hero Section -->
+            <section id="home" class="hero-section">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <div class="hero-visual">
+                            <div class="profile-image">
+                                <div class="profile-image-container">
+                                    <img src="images/carl-new-photo.jpg" alt="Carl Jowen Villamayor" class="profile-img-main" onerror="this.src='https://via.placeholder.com/300x300/3B82F6/ffffff?text=CJ'">
+                                    <img src="images/carl-cartoon.jpg" alt="Carl Jowen Villamayor Cartoon" class="profile-img-hover" onerror="this.src='https://via.placeholder.com/300x300/60A5FA/ffffff?text=💻'">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-text">
+                            <h1 class="hero-title">Carl Jowen Villamayor</h1>
+                            <p class="hero-description">
+                                A 2nd Year BSIT student passionate about web development.<br>
+                            </p>
+                            <div class="hero-buttons">
+                                <a href="#about" class="cta-button primary">
+                                    <span>Get to Know Me</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/CordOnyx" target="_blank" class="social-btn">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="about-section">
+                <div class="container">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p>Greetings! I'm Carl Jowen Villamayor, a determined 24-year-old technology enthusiast currently in my second year of pursuing a Bachelor of Science in Information Technology.</p>
+                            <p>My academic journey is driven by a deep fascination with how technology can transform industries and improve lives. As a mature student.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="skills-section">
+                <div class="container">
+                    <h2 class="section-title">Skills & Learning</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h3 class="skill-title">Gaming</h3>
+                            <p class="skill-description">Passionate gamer with expertise in strategy and competitive gaming</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-guitar"></i>
+                            </div>
+                            <h3 class="skill-title">Guitar Playing</h3>
+                            <p class="skill-description">Playing acoustic and electric guitar with focus on various music genres</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3 class="skill-title">IT Fundamentals</h3>
+                            <p class="skill-description">Learning core IT concepts, networking, and system administration</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="skill-title">System Analysis</h3>
+                            <p class="skill-description">Studying system design and business process optimization</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section">
+                <div class="container">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:Carlvillamayr@gmail.com" class="contact-link">
+                                    <span>Carlvillamayr@gmail.com</span>
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-facebook"></i>
+                                <a href="https://www.facebook.com/CordOnyx" target="_blank" class="contact-link">
+                                    <span>Carl Jowen Villamayor</span>
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>09277431733</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-credits">
+                    <p>Developed by <strong>Lawrence C.Timkang</strong> and <strong>Carl Jowen Villamayor</strong></p>
+                    <p>2nd Year BSIT 2-B Students</p>
+                </div>
+                <div class="footer-rights">
+                    <p>&copy; 2025 Dual Portfolio. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
